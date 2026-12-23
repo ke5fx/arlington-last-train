@@ -15,6 +15,7 @@ the game, made with Godot 4.7.2.
 | Jump | Space |
 | Sprint | Shift |
 | Flashlight on/off | F |
+| Screenshot (downloads a PNG) | F2 |
 | Fire | Left mouse button |
 | Aim (ADS) | Right mouse button |
 | Reload | R |
@@ -23,4 +24,7 @@ the game, made with Godot 4.7.2.
 | Restart | R (paused or game over) |
 
 Click the game view or press Enter to start. The game captures the mouse
-when play starts and releases it when paused.
+when play starts and releases it when paused. To resume after Esc, press Esc
+again or click the game view. Browsers do not let a page capture the mouse
+from the Esc key alone, so after an Esc resume the mouse is captured at the
+next key press or click.
